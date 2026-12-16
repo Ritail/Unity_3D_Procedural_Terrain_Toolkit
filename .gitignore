@@ -139,3 +139,7 @@ crashlytics-build.properties
 
 # JetBrains Rider
 .idea/
+
+# Third-party Asset Store content (not redistributable, import it from the Asset Store)
+/[Aa]ssets/ThirdParty/
+/[Aa]ssets/ThirdParty.meta
