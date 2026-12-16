@@ -1,0 +1,18 @@
+{
+    "name": "PerlinNoiseGenerator.Editor",
+    "rootNamespace": "PerlinNoiseGenerator.EditorTools",
+    "references": [
+        "PerlinNoiseGenerator"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
