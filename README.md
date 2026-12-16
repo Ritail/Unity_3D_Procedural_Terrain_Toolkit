@@ -57,6 +57,7 @@ The result depends only on the **seeds** and settings: the same seeds always pro
 | Render pipeline | Universal Render Pipeline 17.0.3 (demo only — the tool itself works with any pipeline) |
 | Namespace / Assemblies | `PerlinNoiseGenerator` / `PerlinNoiseGenerator` (runtime), `PerlinNoiseGenerator.Editor` (editor) |
 | License | MIT (see [LICENSE](LICENSE)) |
+| Repository size | about **1.9 MB** on GitHub (compressed Git storage, full history, measured 2026-12-16) — about **14.7 MB** of project files once cloned (84 tracked files, mostly the demo scene) |
 
 ### Features
 
@@ -248,6 +249,7 @@ Le résultat ne dépend que des **seeds** et des réglages : les mêmes seeds pr
 | Pipeline de rendu | Universal Render Pipeline 17.0.3 (démo uniquement — l'outil fonctionne avec tout pipeline) |
 | Namespace / Assemblies | `PerlinNoiseGenerator` / `PerlinNoiseGenerator` (runtime), `PerlinNoiseGenerator.Editor` (éditeur) |
 | Licence | MIT (voir [LICENSE](LICENSE)) |
+| Poids du repository | environ **1,9 Mo** sur GitHub (stockage Git compressé, historique complet, mesuré le 16/12/2026) — environ **14,7 Mo** de fichiers une fois cloné (84 fichiers suivis, surtout la scène de démo) |
 
 ### Fonctionnalités
 
